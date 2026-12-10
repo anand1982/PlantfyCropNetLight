@@ -11,6 +11,9 @@
 
 Deploying deep learning models in real-world agricultural fields is often hindered by high computational overhead, memory constraints, complex field background noise, intra-class variations, and subtle visual similarities between different crop diseases. Plantfy-NetLight overcomes these challenges with an exceptionally low footprint of just **$0.139-$0.141$ million parameters** while delivering competitive diagnostic accuracy across multiple horticultural and vegetable pathology benchmarks.
 
+
+* **Plantfy-NetLight:** Model Block Diagram
+![Plantfy-NetLight Model Block Diagram](pic.png)
 ---
 
 ## Key Architectural Highlights
@@ -36,7 +39,8 @@ Evaluated across the **TriCrop-Field** and **MultiFruit-6D** multi-crop patholog
 ---
 
 ## Datasets
-
+* **TriCrop-Field:** Tomato, Chilli, Papaya.
+![TriCrop-Field Dataset Sample Images](TriCrop-Field.png)
 ### 1. TriCrop-Field Dataset
 The **TriCrop-Field** dataset comprises **$9,541$ images** distributed across **3 main crops** (Tomato, Chilli, and Papaya) spanning **$20$ distinct classes**.
 
@@ -70,7 +74,8 @@ The **TriCrop-Field** dataset comprises **$9,541$ images** distributed across **
 </details>
 
 ---
-
+* **MultiFruit-6D Dataset:** Apple, Banana, Citrus, Guava, Mango, Papaya. 
+![MultiFruit-6D Dataset Sample Images](MultiFruit-6D.png)
 ### 2. MultiFruit-6D Dataset
 The **MultiFruit-6D** dataset comprises **$10,113$ images** distributed across **6 major fruit crops** (Apple, Banana, Citrus, Guava, Mango, and Papaya), with $4$ classes per crop spanning **$24$ distinct classes**.
 
