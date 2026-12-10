@@ -1,4 +1,4 @@
-# PlantfyCropNetLight: A Lightweight Multi-Branch Attention Network for Fine-Grained Multi-Crop Pathology Classification
+# Plantfy-NetLight: A Lightweight Multi-Branch Attention Network for Fine-Grained Multi-Crop Pathology Classification
 
 [![Parameters](https://img.shields.io/badge/Parameters-0.139M-brightgreen.svg)]()
 [![Datasets](https://img.shields.io/badge/Datasets-TCP%20%7C%20ABCGMP-blue.svg)]()
@@ -7,9 +7,9 @@
 
 ## Overview
 
-**PlantfyCropNetLight** is an ultra-lightweight, parameter-efficient convolutional neural network (CNN) engineered specifically for robust, real-time plant disease classification on resource-constrained edge devices. 
+**Plantfy-NetLight** is an ultra-lightweight, parameter-efficient convolutional neural network (CNN) engineered specifically for robust, real-time plant disease classification on resource-constrained edge devices. 
 
-Deploying deep learning models in real-world agricultural fields is often hindered by high computational overhead, memory constraints, complex field background noise, intra-class variations, and subtle visual similarities between different crop diseases. PlantfyCropNetLight overcomes these challenges with an exceptionally low footprint of just **$0.139-$0.141$ million parameters** while delivering competitive diagnostic accuracy across multiple horticultural and vegetable pathology benchmarks.
+Deploying deep learning models in real-world agricultural fields is often hindered by high computational overhead, memory constraints, complex field background noise, intra-class variations, and subtle visual similarities between different crop diseases. Plantfy-NetLight overcomes these challenges with an exceptionally low footprint of just **$0.139-$0.141$ million parameters** while delivering competitive diagnostic accuracy across multiple horticultural and vegetable pathology benchmarks.
 
 ---
 
@@ -26,7 +26,7 @@ Deploying deep learning models in real-world agricultural fields is often hinder
 
 ## Experimental Results
 
-Evaluated across the **TriCrop-Field** and **MultiFruit-6D** multi-crop pathology benchmarks spanning eight major fruit and vegetable crops, PlantfyCropNetLight outperforms leading state-of-the-art lightweight models across Accuracy, Precision, Recall, and $F_1$-Score:
+Evaluated across the **TriCrop-Field** and **MultiFruit-6D** multi-crop pathology benchmarks spanning eight major fruit and vegetable crops, Plantfy-NetLight outperforms leading state-of-the-art lightweight models across Accuracy, Precision, Recall, and $F_1$-Score:
 
 | Dataset | Total Crops | Total Classes | Parameters | CBAM MLP Activation | Training Accuracy | Validation Accuracy |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -104,7 +104,7 @@ PlantfyCropNetLight/
 ├── assets/                  # Architecture diagrams & sample dataset figures (TriCrop-Field.png, MultiFruit-6D-55.png)
 ├── configs/                 # Dataset-specific hyperparameters (ReLU for TriCrop-Field, Swish for MultiFruit-6D)
 ├── data/                    # Dataset directory & preprocessing scripts
-├── models/                  # PlantfyCropNetLight architecture & CBAM modules
+├── models/                  # Plantfy-NetLight architecture & CBAM modules
 ├── train.py                 # Training and validation pipeline
 ├── evaluate.py              # Model evaluation & ablation study scripts
 ├── requirements.txt         # Project dependencies
